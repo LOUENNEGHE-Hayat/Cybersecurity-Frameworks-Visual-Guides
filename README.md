@@ -21,5 +21,4 @@ Ce projet contient trois guides visuels complets basés sur les dernières mises
 * **Structure :** Les 6 fonctions critiques, incluant la nouvelle fonction **GOVERN**.
 * **Usage :** Outil flexible pour toutes les tailles d'organisations.
 
----
 
