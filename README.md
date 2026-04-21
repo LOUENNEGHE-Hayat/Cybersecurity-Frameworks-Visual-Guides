@@ -23,19 +23,3 @@ Ce projet contient trois guides visuels complets basés sur les dernières mises
 
 ---
 
-## 🚀 Pourquoi utiliser ces guides ?
-
-* **À jour :** Basés sur les versions 2022 pour l'ISO et 2024 pour le NIST.
-* **Comparatifs :** Tableaux intégrés pour comprendre les différences entre NIST CSF et ISO 27001.
-* **Visualisation :** Format HTML/CSS moderne pour une consultation rapide et agréable.
-
----
-
-## 🛠️ Utilisation
-
-1. Clonez le dépôt.
-2. Ouvrez les fichiers `.html` dans n'importe quel navigateur.
-3. Utilisez-les pour vos révisions, vos présentations en entreprise ou comme aide-mémoire lors d'audits.
-
-## ⚖️ Licence
-[Choisis ta licence, ex: MIT]
